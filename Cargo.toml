@@ -1,0 +1,7 @@
+[package]
+name = "rusty-hoops"
+version = "0.1.0"
+edition = "2021"
+description = "Static HTML/CSS tournament bracket pool report generator backed by SQLite"
+
+[dependencies]
